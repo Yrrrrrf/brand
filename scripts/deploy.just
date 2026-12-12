@@ -12,11 +12,30 @@ cycle: prepare build
 
 [group('deploy')]
 [doc('Install Brand in the local Typst package store')]
-deploy-local: (_workspace-deploy 'brand' 'local')
+[script('nu')]
+deploy-local:
+    if ("../scripts/_workspace.just" | path exists) {
+        ^$env.TYPST_JUST _workspace-deploy local
+        return
+    }
+    let source = "build/package/local"
+    ^$env.TYPST_JUST build local
+    let pkg = (open ($source | path join "typst.toml") | get package)
+    if $pkg.name !~ '^[a-z][a-z0-9-]*$' or $pkg.version !~ '^\d+\.\d+\.\d+$' {
+        error make {msg: "Invalid name or version in the staged typst.toml"}
+    }
+    let data = ($env.XDG_DATA_HOME? | default ($nu.home-dir | path join ".local" "share"))
+    let packages = ($env.TYPST_PACKAGE_PATH? | default ($data | path join "typst" "packages"))
+    let destination = ($packages | path join "local" $pkg.name $pkg.version | path expand --no-symlink)
+    if ($destination | path type) == "symlink" {
+        error make {msg: $"Expected a directory at ($destination), found a symlink"}
+    }
+    ^$env.TYPST_JUST _copy-package $source $destination
+    ^$env.TYPST_JUST _status $pkg.name installed $destination
 
 [group('deploy')]
 [doc('Stage Brand and open a Typst Universe preview PR')]
-deploy-preview: (_workspace-deploy 'brand' 'preview')
+deploy-preview: (_workspace-deploy 'preview')
 
 [group('deploy')]
 [doc('Install locally and stage preview')]

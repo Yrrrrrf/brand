@@ -25,4 +25,4 @@ All current consumer recipes/helpers/entries/adapters total 441 lines. Engine li
 
 The direct responsibility proof matters more than line count: recipes have zero JSON/sys.inputs reads, page/font/palette setup, raw table-cell flattening or private Brand imports. They declare domain fields/labels/content and compose bound components. The core does not import the consumer.
 
-Reproduce with `python scripts/measure.py`. `tests/baseline/chimera-templates.json` retains the six exact source bodies extracted from the user-supplied snapshot plus its SHA-256. Lines containing only whitespace or beginning with // are excluded; inline comments and native schema declarations count. Measurements and each denominator are in `docs/boilerplate.json`.
+Reproducing the historical comparison requires the original six templates and measurement script. The count omits blank lines and lines beginning with `//`. It includes inline comments and native schema declarations.

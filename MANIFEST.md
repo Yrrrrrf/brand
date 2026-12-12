@@ -12,13 +12,11 @@
 | `src/utils/` | Exact decimal display and calendar/timestamp validation |
 | `src/compute.typ` | Pure inspection/path helpers; no business arithmetic |
 | `examples/chimera/` | Six domain schemas, thin recipes, fixtures, adapters, trusted entries |
-| `examples/native/`, `examples/components/` | Papers, media, long tables, presets, component catalog |
-| `examples/rendered/` | Checked release PDFs |
-| `tests/` | Pure contracts, intended failures, source baseline and reviewed raster references |
-| `fonts/`, `assets/` | Explicit reproducibility inputs and synthetic example media |
-| `docs/` | Manual, contracts, migration, measurements, verification and release evidence |
-| `scripts/`, `justfile`, `flake.nix` | Compile/check/stage/install/package workflows |
+| `examples/native/`, `examples/components/` | Papers, media, long tables, presets, and component catalog |
+| `fonts/` | DejaVu fonts for reproducible local examples and the manual |
+| `docs/` | Manual, public API, schema, and historical recipe measurements |
+| `scripts/`, `justfile`, `flake.nix` | Compile, check, stage, and install workflows |
 
-`typst.toml` excludes documentation/examples/tests/scripts/fonts/build from an installed package. The complete repository ZIP keeps these development and review inputs. Fonts are host inputs, not package-distributed font installation logic.
+Preview staging includes `src/`, `typst.toml`, `README.md`, `LICENSE`, and the linked API, schema, and PDF manual. The manifest excludes documentation from the downloaded package bundle. Media examples require local fixture files under `assets/`. Generated example PDFs stay out of Git.
 
-Folio supplied architectural inspiration; its phases, audit dashboards and project schemas are not copied into Brand. The six old Chimera recipes in the test baseline are user-supplied reference material for a reproducible comparison.
+Folio supplied architectural inspiration. The Chimera examples keep their project-specific schemas and recipes under `examples/`.

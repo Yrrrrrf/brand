@@ -155,7 +155,7 @@
 )
 #v((kit.space)())
 #(kit.section)(id: "verify", title: "Build and inspect", level: 2)[
-  From the development workspace, run #raw("just ci brand") to compile the native examples and check the package. Run #raw("just build brand preview") and #raw("just verify brand --to preview") to smoke-test the packaged import.
+  From the Brand source checkout, run #raw("just ci") to compile the native examples and check the package. Run #raw("just build preview") to stage a release, or #raw("just deploy-local") to try an installed import.
 
   Use Typst 0.15.0 or later. When using Brand as an imported package, construct a Typst path in your project before passing a local JSON file or image to Brand.
 ]

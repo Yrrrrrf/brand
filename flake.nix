@@ -7,11 +7,7 @@
     in {
       devShells = eachSystem (pkgs: {
         default = pkgs.mkShell {
-          packages = with pkgs; [ python311 just typst typstyle ];
-          shellHook = ''
-            echo "Brand: create .venv and install requirements-dev.txt for the pinned 0.15.0 checks."
-            echo "Nixpkgs Typst may differ; the Python runner enforces the release compiler."
-          '';
+          packages = with pkgs; [ just nushell rsync typst typstyle ];
         };
       });
     };

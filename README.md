@@ -2,7 +2,7 @@
 
 Apply the same identity, typography, and page layout across proposals, invoices, and reports. Brand provides reusable letterheads, covers, cards, and typed tables. You supply the document content and can define a schema to validate structured inputs before rendering.
 
-Requires Typst 0.15.0 or later. Brand has no Typst package dependencies.
+Requires Typst 0.15.0 or later. Brand has no Typst package dependencies. To try the examples from a source checkout, run `just deploy-local` and use `@local/brand:0.0.1` in the imports below.
 
 ## Start with a brand kit
 
@@ -63,8 +63,8 @@ Brand applies declared defaults, validates the resulting data, and calls the ren
 - [Data schemas and JSON](docs/schema.md) covers the `brand.render/1` envelope, including project-local paths.
 - [PDF manual](docs/manual.pdf) covers document composition and includes component examples.
 
-## Development workspace
+## Development
 
-From the workspace root, run `just ci brand` for the native examples, metadata, and entry point checks. Run `just manual brand` to render the manual and `just build brand preview` followed by `just verify brand --to preview` to check the packaged import.
+From this repository, run `just ci` to compile the native examples and check the entry point. Run `just manual` to render the manual and `just build preview` to stage the release files. See the [contribution guide](https://github.com/Yrrrrrf/brand/blob/main/CONTRIBUTING.md).
 
 Brand is distributed under the MIT License.
