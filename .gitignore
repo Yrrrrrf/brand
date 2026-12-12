@@ -1,0 +1,19 @@
+# all that start with a dot except .gitignore
+.*
+!.gitignore
+
+# ignore lockfiles
+*.lock
+
+# generated files
+*.pdf
+
+# some stuff...
+pi-dt
+!manual.pdf
+
+build/
+__pycache__/
+*.pyc
+*.zip
+!.github/

@@ -1,0 +1,65 @@
+{
+  "subject_property": {
+    "address": "123 Example Lane, Austin, TX",
+    "owner_name": "Example Owner",
+    "description": "A bright home with flexible living spaces, a sheltered terrace and a garden. All information in this fixture is synthetic.",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "sqft": 1850,
+    "year_built": 2008,
+    "image": "host-staged-property.png"
+  },
+  "generated_by": {
+    "name": "Alex Rivera",
+    "title": "Property Advisor",
+    "email": "alex@example.test",
+    "phone": "+1 555 0100",
+    "license": "DEMO-001"
+  },
+  "generated_at": "2026-10-10",
+  "comparables": [
+    {
+      "address": "200 Sample Street, Austin, TX",
+      "sold_date": "2026-09-10",
+      "sold_price": "570000.00",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 1850,
+      "distance_miles": "1.2",
+      "image": "host-staged-property.png"
+    },
+    {
+      "address": "201 Sample Street, Austin, TX",
+      "sold_date": "2026-09-11",
+      "sold_price": "610000.00",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 1850,
+      "distance_miles": "2.2",
+      "image": "host-staged-property.png"
+    },
+    {
+      "address": "202 Sample Street, Austin, TX",
+      "sold_date": "2026-09-12",
+      "sold_price": "585000.00",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 1850,
+      "distance_miles": "3.2",
+      "image": "host-staged-property.png"
+    }
+  ],
+  "market_stats": {
+    "median_price": "580000.00",
+    "avg_days_on_market": 34,
+    "price_trend_percent": "-2.50"
+  },
+  "valuation": {
+    "estimated_value": "595000.00",
+    "confidence_range": [
+      "560000.00",
+      "620000.00"
+    ],
+    "methodology": "Supplied comparative sales analysis. No valuation is calculated by Brand."
+  }
+}

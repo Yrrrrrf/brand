@@ -1,0 +1,72 @@
+{
+  "currency": "MXN",
+  "identity": {
+    "name": "Chimera",
+    "tagline": "Document Engine",
+    "logo_asset": "company-logo"
+  },
+  "assets": {
+    "company-logo": {
+      "path": "/assets/company-logo.png",
+      "mime_type": "image/png"
+    },
+    "property-hero": {
+      "path": "/assets/property-hero.png",
+      "mime_type": "image/png"
+    },
+    "agent-portrait": {
+      "path": "/assets/agent-portrait.png",
+      "mime_type": "image/png"
+    },
+    "market-chart": {
+      "path": "/assets/market-chart.png",
+      "mime_type": "image/png"
+    },
+    "product-example": {
+      "path": "/assets/product-example.png",
+      "mime_type": "image/png"
+    }
+  },
+  "bindings": {
+    "logo": "company-logo",
+    "hero": "property-hero",
+    "agent_photo": "agent-portrait",
+    "product": "product-example"
+  },
+  "locale": "en",
+  "title": "Legacy adoption example",
+  "specification_order": [
+    {
+      "key": "power",
+      "label": "Power"
+    },
+    {
+      "key": "temperature",
+      "label": "Temperature"
+    },
+    {
+      "key": "enclosure",
+      "label": "Enclosure"
+    }
+  ],
+  "feature_vocabulary": [
+    {
+      "key": "terrace",
+      "label": "Covered terrace"
+    },
+    {
+      "key": "garden",
+      "label": "Garden"
+    },
+    {
+      "key": "workspace",
+      "label": "Dedicated workspace"
+    },
+    {
+      "key": "pool",
+      "label": "Pool"
+    }
+  ],
+  "disclaimer": "Synthetic adoption example. Supplied amounts are not recalculated.",
+  "watermark_text": "DRAFT"
+}

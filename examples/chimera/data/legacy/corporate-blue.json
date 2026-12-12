@@ -1,0 +1,55 @@
+{
+  "template_config": {
+    "branding": {
+      "primaryColor": "#2563eb"
+    },
+    "layout": {
+      "pageSize": "a4"
+    }
+  },
+  "company": {
+    "name": "Chimera Industrial",
+    "logo_url": "host-staged-logo.png",
+    "address": {
+      "street": "Av. Ejemplo 100",
+      "city": "Ciudad de México",
+      "country": "México"
+    },
+    "tax_id": "DEMO000000"
+  },
+  "customer": {
+    "name": "Example Systems",
+    "billing_address": {
+      "street": "Calle Muestra 200",
+      "city": "Ciudad de México",
+      "country": "México"
+    },
+    "email": "billing@example.test"
+  },
+  "invoice": {
+    "number": "CORP-001",
+    "issue_date": "2026-10-10",
+    "due_date": "2026-11-09",
+    "subtotal": "5400.00",
+    "tax": "864.00",
+    "total": "6264.00",
+    "tax_label": "IVA (16%)",
+    "currency": "MXN"
+  },
+  "line_items": [
+    {
+      "description": "Equipment installation and commissioning",
+      "quantity": 2,
+      "unit_price": "1950.00",
+      "amount": "3900.00"
+    },
+    {
+      "description": "Operator training",
+      "quantity": 1,
+      "unit_price": "1500.00",
+      "amount": "1500.00"
+    }
+  ],
+  "payment_terms": "Payment due on the supplied date.",
+  "notes": "Synthetic example. Amounts are supplied by the producer."
+}

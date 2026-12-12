@@ -1,0 +1,10 @@
+{
+  "title": "Industrial Controller",
+  "sku": "CTRL-001",
+  "specs": {
+    "power": "24 V DC",
+    "temperature": "-10 to 60 °C",
+    "enclosure": "IP65"
+  },
+  "price": "1499.00"
+}

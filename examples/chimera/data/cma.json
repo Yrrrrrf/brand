@@ -1,0 +1,205 @@
+{
+  "schema": "brand.render/1",
+  "brand": {
+    "id": "chimera-corporate",
+    "version": "0.0.1",
+    "preset": "corporate",
+    "identity": {
+      "name": "Chimera",
+      "tagline": "Document Engine",
+      "logo_asset": "company-logo",
+      "contact": {
+        "website": "https://example.test"
+      }
+    }
+  },
+  "document": {
+    "id": "example-cma",
+    "template_id": "listing/cma",
+    "template_version": "0.0.1",
+    "title": "Cma",
+    "locale": "en",
+    "created_at": "2026-10-10T22:00:00Z",
+    "generated_by": {
+      "kind": "system",
+      "id": "fixture-generator"
+    },
+    "page_numbers": true,
+    "watermark": null
+  },
+  "data": {
+    "subject": {
+      "address": "123 Example Lane, Austin, TX",
+      "owner_name": "Example Owner",
+      "description": "A bright home with flexible living spaces, a sheltered terrace and a garden. All information in this fixture is synthetic.",
+      "facts": [
+        {
+          "label": "Bedrooms",
+          "value": "3"
+        },
+        {
+          "label": "Bathrooms",
+          "value": "2"
+        },
+        {
+          "label": "Interior",
+          "value": "1,850 sq ft"
+        },
+        {
+          "label": "Built",
+          "value": "2008"
+        }
+      ],
+      "hero_asset": "property-hero"
+    },
+    "prepared_by": {
+      "name": "Alex Rivera",
+      "role": "Property Advisor",
+      "email": "alex@example.test",
+      "phone": "+1 555 0100",
+      "lines": [
+        "License: DEMO-001"
+      ],
+      "photo_asset": "agent-portrait"
+    },
+    "prepared_date": "2026-10-10",
+    "comparables": [
+      {
+        "address": "200 Sample Street, Austin, TX",
+        "sold_date": "2026-09-10",
+        "sold_price": {
+          "amount": "570000.00",
+          "currency": "USD"
+        },
+        "facts": [
+          {
+            "label": "Bedrooms",
+            "value": "3"
+          },
+          {
+            "label": "Bathrooms",
+            "value": "2"
+          },
+          {
+            "label": "Interior",
+            "value": "1,850 sq ft"
+          }
+        ],
+        "distance_display": "1.2 miles",
+        "image_asset": "property-hero",
+        "price_per_area": {
+          "amount": "315.00",
+          "currency": "USD"
+        },
+        "price_per_area_label": "Supplied USD per sq ft"
+      },
+      {
+        "address": "201 Sample Street, Austin, TX",
+        "sold_date": "2026-09-11",
+        "sold_price": {
+          "amount": "610000.00",
+          "currency": "USD"
+        },
+        "facts": [
+          {
+            "label": "Bedrooms",
+            "value": "3"
+          },
+          {
+            "label": "Bathrooms",
+            "value": "2"
+          },
+          {
+            "label": "Interior",
+            "value": "1,850 sq ft"
+          }
+        ],
+        "distance_display": "2.2 miles",
+        "image_asset": "property-hero",
+        "price_per_area": {
+          "amount": "315.00",
+          "currency": "USD"
+        },
+        "price_per_area_label": "Supplied USD per sq ft"
+      },
+      {
+        "address": "202 Sample Street, Austin, TX",
+        "sold_date": "2026-09-12",
+        "sold_price": {
+          "amount": "585000.00",
+          "currency": "USD"
+        },
+        "facts": [
+          {
+            "label": "Bedrooms",
+            "value": "3"
+          },
+          {
+            "label": "Bathrooms",
+            "value": "2"
+          },
+          {
+            "label": "Interior",
+            "value": "1,850 sq ft"
+          }
+        ],
+        "distance_display": "3.2 miles",
+        "image_asset": "property-hero",
+        "price_per_area": {
+          "amount": "315.00",
+          "currency": "USD"
+        },
+        "price_per_area_label": "Supplied USD per sq ft"
+      }
+    ],
+    "market_stats": {
+      "median_price": {
+        "amount": "580000.00",
+        "currency": "USD"
+      },
+      "avg_days_on_market": 34,
+      "price_trend_percent": "-2.50"
+    },
+    "valuation": {
+      "estimated_value": {
+        "amount": "595000.00",
+        "currency": "USD"
+      },
+      "confidence_range": {
+        "low": {
+          "amount": "560000.00",
+          "currency": "USD"
+        },
+        "high": {
+          "amount": "620000.00",
+          "currency": "USD"
+        }
+      },
+      "methodology": "Supplied comparative sales analysis. No valuation is calculated by Brand."
+    },
+    "disclaimer": "This synthetic CMA is an estimate example, not an official appraisal or guarantee.",
+    "chart_asset": "market-chart"
+  },
+  "assets": {
+    "company-logo": {
+      "path": "/assets/company-logo.png",
+      "mime_type": "image/png"
+    },
+    "property-hero": {
+      "path": "/assets/property-hero.png",
+      "mime_type": "image/png"
+    },
+    "agent-portrait": {
+      "path": "/assets/agent-portrait.png",
+      "mime_type": "image/png"
+    },
+    "market-chart": {
+      "path": "/assets/market-chart.png",
+      "mime_type": "image/png"
+    },
+    "product-example": {
+      "path": "/assets/product-example.png",
+      "mime_type": "image/png"
+    }
+  }
+}

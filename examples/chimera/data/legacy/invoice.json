@@ -1,0 +1,15 @@
+{
+  "ref": "INV-001",
+  "date": "2026-10-10",
+  "customer": "Example Manufacturing",
+  "currency": "USD",
+  "lines": [
+    {
+      "desc": "Industrial Controller",
+      "qty": 2,
+      "price": "1499.00",
+      "total": "2998.00"
+    }
+  ],
+  "total": "2998.00"
+}

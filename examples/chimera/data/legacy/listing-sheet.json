@@ -1,0 +1,49 @@
+{
+  "property": {
+    "title": "Brookside House",
+    "description": "A bright home with flexible living spaces, a sheltered terrace and a garden. All information in this fixture is synthetic.",
+    "address": {
+      "formatted": "123 Example Lane, Austin, TX"
+    },
+    "price": {
+      "currency_symbol": "$",
+      "formatted_amount": "595000.00"
+    },
+    "specifications": {
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 1850,
+      "lot_size": 4000
+    },
+    "features": {
+      "terrace": true,
+      "garden": true,
+      "workspace": true,
+      "pool": false
+    },
+    "media": {
+      "hero": {
+        "url": "host-staged-property.png"
+      }
+    }
+  },
+  "agent": {
+    "name": "Alex Rivera",
+    "title": "Property Advisor",
+    "email": "alex@example.test",
+    "phone": "+1 555 0100",
+    "license": "DEMO-001"
+  },
+  "branding": {
+    "company_name": "Chimera",
+    "logo": "host-staged-logo.png",
+    "tagline": "Document Engine"
+  },
+  "compliance": {
+    "legal_disclaimers": [
+      "Illustrative property information only; verify all details independently."
+    ],
+    "mls_id": "DEMO-001",
+    "watermark_required": false
+  }
+}

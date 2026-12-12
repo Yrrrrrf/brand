@@ -1,0 +1,35 @@
+{
+  "property": {
+    "title": "Brookside House"
+  },
+  "financials": {
+    "sales_price": {
+      "currency_symbol": "$",
+      "formatted_amount": "500000.00"
+    },
+    "mortgage_payoff": {
+      "currency_symbol": "$",
+      "formatted_amount": "100000.00"
+    },
+    "commission": {
+      "currency_symbol": "$",
+      "formatted_amount": "30000.00"
+    },
+    "closing_costs": {
+      "currency_symbol": "$",
+      "formatted_amount": "2500.00"
+    },
+    "taxes": {
+      "currency_symbol": "$",
+      "formatted_amount": "1200.00"
+    },
+    "repairs": {
+      "currency_symbol": "$",
+      "formatted_amount": "5000.00"
+    },
+    "estimated_net": {
+      "currency_symbol": "$",
+      "formatted_amount": "361300.00"
+    }
+  }
+}

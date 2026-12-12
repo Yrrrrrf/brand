@@ -1,0 +1,86 @@
+{
+  "schema": "brand.render/1",
+  "brand": {
+    "id": "chimera-corporate",
+    "version": "0.0.1",
+    "preset": "corporate",
+    "identity": {
+      "name": "Chimera",
+      "tagline": "Document Engine",
+      "logo_asset": "company-logo",
+      "contact": {
+        "website": "https://example.test"
+      }
+    }
+  },
+  "document": {
+    "id": "example-sellers-net",
+    "template_id": "listing/sellers-net",
+    "template_version": "0.0.1",
+    "title": "Sellers Net",
+    "locale": "en",
+    "created_at": "2026-10-10T22:00:00Z",
+    "generated_by": {
+      "kind": "system",
+      "id": "fixture-generator"
+    },
+    "page_numbers": true,
+    "watermark": null
+  },
+  "data": {
+    "property_title": "Brookside House",
+    "financials": {
+      "sales_price": {
+        "amount": "500000.00",
+        "currency": "USD"
+      },
+      "mortgage_payoff": {
+        "amount": "100000.00",
+        "currency": "USD"
+      },
+      "commission": {
+        "amount": "30000.00",
+        "currency": "USD"
+      },
+      "closing_costs": {
+        "amount": "2500.00",
+        "currency": "USD"
+      },
+      "taxes": {
+        "amount": "1200.00",
+        "currency": "USD"
+      },
+      "repairs": {
+        "amount": "5000.00",
+        "currency": "USD"
+      },
+      "estimated_net": {
+        "amount": "361300.00",
+        "currency": "USD"
+      }
+    },
+    "disclaimer": "Estimate only. The supplied net figure is not recomputed by the renderer."
+  },
+  "assets": {
+    "company-logo": {
+      "path": "/assets/company-logo.png",
+      "mime_type": "image/png"
+    },
+    "property-hero": {
+      "path": "/assets/property-hero.png",
+      "mime_type": "image/png"
+    },
+    "agent-portrait": {
+      "path": "/assets/agent-portrait.png",
+      "mime_type": "image/png"
+    },
+    "market-chart": {
+      "path": "/assets/market-chart.png",
+      "mime_type": "image/png"
+    },
+    "product-example": {
+      "path": "/assets/product-example.png",
+      "mime_type": "image/png"
+    }
+  }
+}
