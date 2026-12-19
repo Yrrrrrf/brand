@@ -1,14 +1,14 @@
 #import "../src/lib.typ": make-brand
 #let kit = make-brand(
-  identity: (name: "Brand", tagline: "v0.0.1"),
+  identity: (name: "Brandloom", tagline: "v0.0.1"),
   tokens: (
     colors: (primary: rgb("#145e70")),
     page: (paper: "a4", margin: 20mm),
   ),
 )
 #show: kit.document.with(meta: (
-  title: "Brand v0.0.1 — Manual",
-  author: "Brand",
+  title: "Brandloom v0.0.1 — Manual",
+  author: "Brandloom",
   subject: "A native document engine",
   page_numbers: true,
   created_at: "2026-10-10T22:00:00Z",
@@ -16,11 +16,11 @@
 #set text(font: "DejaVu Sans")
 #show raw: set text(font: "DejaVu Sans Mono", size: 8pt)
 #(kit.letterhead)(
-  title: "Brand v0.0.1",
+  title: "Brandloom v0.0.1",
   subtitle: "A reusable engine for branded business documents",
 )
 #(kit.section)(id: "purpose", title: "What the core owns", level: 2)[
-  Brand resolves identity, tokens, locale and assets once. A bound kit renders recurring document components; a trusted descriptor declares a schema and selects content. The runner validates the data and wraps it in one native document.
+  Brandloom resolves identity, tokens, locale and assets once. A bound kit renders recurring document components; a trusted descriptor declares a schema and selects content. The runner validates the data and wraps it in one native document.
 ]
 #v((kit.space)())
 #(kit.data-table)(
@@ -30,7 +30,7 @@
   ),
   rows: (
     (
-      owner: "Brand",
+      owner: "Brandloom",
       work: "Theme, chrome, typed components, exact display, schema validation",
     ),
     (
@@ -47,10 +47,10 @@
 #(kit.note)(
   title: "One-way dependency",
   intent: "info",
-)[Folio inspired the module structure. Brand is independent; future Folio → Brand adoption can use the public facade.]
+)[Folio inspired the module structure. Brandloom is independent; future Folio → Brandloom adoption can use the public facade.]
 #(kit.section)(id: "native", title: "Start with a kit", level: 2)[
   ```typst
-  #import "src/lib.typ": make-brand
+  #import "@preview/brandloom:0.0.1": make-brand
   #let kit = make-brand(identity: (name: "Northstar Studio"))
   #show: kit.document.with(meta: (title: "Hello", page_numbers: true))
   #(kit.card)(title: "Ready")[Your content.]
@@ -95,7 +95,7 @@
 #(kit.note)(
   title: "Accounting remains upstream",
   intent: "warning",
-)[Brand does not compute taxes, seller proceeds, price per area or valuations. It displays supplied values.]
+)[Brandloom does not compute taxes, seller proceeds, price per area or valuations. It displays supplied values.]
 #pagebreak()
 #(kit.section)(id: "components", title: "Recurring composition", level: 1)[
   Content: heading, section, body, fine-print, card, badge, metric, facts and note.
@@ -155,7 +155,7 @@
 )
 #v((kit.space)())
 #(kit.section)(id: "verify", title: "Build and inspect", level: 2)[
-  From the Brand source checkout, run #raw("just ci") to compile the native examples and check the package. Run #raw("just build preview") to stage a release, or #raw("just deploy-local") to try an installed import.
+  From the Brandloom source checkout, run #raw("just ci") to compile the native examples and check the package. Run #raw("just build preview") to stage a release, or #raw("just deploy-local") to try an installed import.
 
-  Use Typst 0.15.0 or later. When using Brand as an imported package, construct a Typst path in your project before passing a local JSON file or image to Brand.
+  Use Typst 0.15.0 or later. When using Brandloom as an imported package, construct a Typst path in your project before passing a local JSON file or image to Brandloom.
 ]

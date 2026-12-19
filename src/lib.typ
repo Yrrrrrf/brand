@@ -1,4 +1,4 @@
-/// Brand v0.0.1 — curated public facade.
+/// Brandloom v0.0.1 — curated public facade.
 #import "core/kit.typ": inspect-brand, make-brand
 #import "core/pipeline.typ": define-template
 #import "core/orchestrator.typ": render-document

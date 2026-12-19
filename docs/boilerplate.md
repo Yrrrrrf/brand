@@ -19,10 +19,10 @@ This percentage compares only those six recipe files. It is **not** a total-repo
 | Modern entry glue | 18 |
 | Legacy entry glue | 36 |
 | Explicit legacy adapters | 133 |
-| Reusable Brand engine | 905 |
+| Reusable Brandloom engine | 905 |
 
 All current consumer recipes/helpers/entries/adapters total 441 lines. Engine lines are a shared reusable cost. Neither the old seven design helpers nor the new docs/tests/assets are included in the recipe comparison.
 
-The direct responsibility proof matters more than line count: recipes have zero JSON/sys.inputs reads, page/font/palette setup, raw table-cell flattening or private Brand imports. They declare domain fields/labels/content and compose bound components. The core does not import the consumer.
+The direct responsibility proof matters more than line count: recipes have zero JSON/sys.inputs reads, page/font/palette setup, raw table-cell flattening or private Brandloom imports. They declare domain fields/labels/content and compose bound components. The core does not import the consumer.
 
 Reproducing the historical comparison requires the original six templates and measurement script. The count omits blank lines and lines beginning with `//`. It includes inline comments and native schema declarations.

@@ -47,6 +47,6 @@ _workspace-deploy $profile:
 
 [default]
 [group('meta')]
-[doc('List Brand recipes')]
+[doc('List Brandloom recipes')]
 @list:
     "$TYPST_JUST" --list --unsorted

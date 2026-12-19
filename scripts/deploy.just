@@ -1,9 +1,9 @@
 [group('ci')]
-[doc('Run Brand tests, then check the package entry point')]
+[doc('Run Brandloom tests, then check the package entry point')]
 ci: test check
 
 [group('deploy')]
-[doc('Stage the checked Brand package in build/package/<profile>')]
+[doc('Stage the checked Brandloom package in build/package/<profile>')]
 build profile='local': (_profile profile) ci manual (_stage-package profile)
 
 [group('deploy')]
@@ -11,7 +11,7 @@ build profile='local': (_profile profile) ci manual (_stage-package profile)
 cycle: prepare build
 
 [group('deploy')]
-[doc('Install Brand in the local Typst package store')]
+[doc('Install Brandloom in the local Typst package store')]
 [script('nu')]
 deploy-local:
     if ("../scripts/_workspace.just" | path exists) {
@@ -34,7 +34,7 @@ deploy-local:
     ^$env.TYPST_JUST _status $pkg.name installed $destination
 
 [group('deploy')]
-[doc('Stage Brand and open a Typst Universe preview PR')]
+[doc('Stage Brandloom and open a Typst Universe preview PR')]
 deploy-preview: (_workspace-deploy 'preview')
 
 [group('deploy')]

@@ -1,6 +1,6 @@
-# Brand 0.0.1 package manifest
+# Brandloom 0.0.1 package manifest
 
-**Public entry:** `src/lib.typ`. **Compiler:** Typst 0.15.0. **Render envelope:** `brand.render/1`. **Dependency direction:** consumer → Brand; Brand has no external Typst package dependencies.
+**Public entry:** `src/lib.typ`. **Compiler:** Typst 0.15.0. **Render envelope:** `brand.render/1`. **Dependency direction:** consumer → Brandloom; Brandloom has no external Typst package dependencies.
 
 | Path | Responsibility |
 | --- | --- |

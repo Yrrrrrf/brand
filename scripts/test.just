@@ -1,5 +1,5 @@
 [group('test')]
-[doc('Compile the native Brand examples and smoke tests, or one selected document')]
+[doc('Compile the native Brandloom examples and smoke tests, or one selected document')]
 [script('bash')]
 test $fixture='':
     set -euo pipefail

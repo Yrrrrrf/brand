@@ -1,6 +1,6 @@
-# Brand 0.0.1 public API
+# Brandloom 0.0.1 public API
 
-Import `@preview/brand:0.0.1`. Brand has no Typst package dependencies. A kit is an immutable value that captures its validated configuration. Call its function fields with `(kit.method)(...)`.
+Import `@preview/brandloom:0.0.1`. Brandloom has no Typst package dependencies. A kit is an immutable value that captures its validated configuration. Call its function fields with `(kit.method)(...)`.
 
 | Export | Contract |
 | --- | --- |
